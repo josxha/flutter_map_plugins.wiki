@@ -1,4 +1,3 @@
-# Use the In-Memory Store (for testing)
 The In-Memory Story keeps it cached tiles in memory and starts empty on every app start or hot restart.
 
 ### Implementation
