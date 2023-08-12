@@ -1,4 +1,9 @@
+### Details
+
 The In-Memory Story keeps it cached tiles in memory and starts empty on every app start or hot restart.
+
+- easiest to use
+- not persistent
 
 ### Implementation
 
