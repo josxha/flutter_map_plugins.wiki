@@ -1,11 +1,11 @@
-### Details
+## Details
 
 The In-Memory Story keeps it cached tiles in memory and starts empty on every app start or hot restart.
 
 - easiest to use
 - not persistent
 
-### Implementation
+## Implementation
 
 ```dart
 import 'package:dio_cache_interceptor/dio_cache_interceptor.dart';
