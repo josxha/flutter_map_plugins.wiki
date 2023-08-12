@@ -1,10 +1,10 @@
-### Details 
+## Details 
 
 This Cache Store is the most basic persistant store and stores the tile images to the file system.
 - easy to use
 - does not requires additional dependencies (except the `path_provider` package)
 
-### Implementation
+## Implementation
 
 ```dart
 import 'dart:io';
