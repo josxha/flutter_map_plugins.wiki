@@ -1,6 +1,6 @@
 ## Details 
 
-This Cache Store uses the Hive package as a store. 
+This Cache Store saves it's tiles directly to the file system. This solution does not require any other dependencies. 
 
 ## Implementation
 
