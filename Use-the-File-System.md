@@ -2,6 +2,9 @@
 
 This Cache Store saves it's tiles directly to the file system. This solution does not require any other dependencies. 
 
+- No additional packages required
+- Limited functionality
+
 ## Implementation
 
 ```dart
